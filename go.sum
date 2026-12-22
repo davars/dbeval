@@ -133,8 +133,8 @@ github.com/syndtr/goleveldb v1.0.0 h1:fBdIW9lB4Iz0n9khmH8w27SJ3QEJ7+IgjPEwGSZiFd
 github.com/syndtr/goleveldb v1.0.0/go.mod h1:ZVVdQEZoIme9iO1Ch2Jdy24qqXrMMOU6lpPAyBWyWuQ=
 github.com/tmthrgd/go-hex v0.0.0-20190904060850-447a3041c3bc h1:9lRDQMhESg+zvGYmW5DyG0UqvY96Bu5QYsTLvCHdrgo=
 github.com/tmthrgd/go-hex v0.0.0-20190904060850-447a3041c3bc/go.mod h1:bciPuU6GHm1iF1pBvUfxfsH0Wmnc2VbpgvbI9ZWuIRs=
-github.com/upper/db/v4 v4.19.6 h1:tLkOSDjBfHDMI4rmBRrYpK8ETtffVFqX5gpSJe+P7uI=
-github.com/upper/db/v4 v4.19.6/go.mod h1:PdT93cLLaPSPAb80Uavyce2/EmSsrQxfxoqDMCe7gMw=
+github.com/upper/db/v4 v4.19.8 h1:g6JrfVw2M24PgTFDzUznuq2kUGRKJc7ea+rRfEmZD8w=
+github.com/upper/db/v4 v4.19.8/go.mod h1:PdT93cLLaPSPAb80Uavyce2/EmSsrQxfxoqDMCe7gMw=
 github.com/uptrace/bun v1.3.0 h1:hUcbfRpbQk4/upFSI+uZf6jSJw5A0lkIKt0XdpvbUZo=
 github.com/uptrace/bun v1.3.0/go.mod h1:wNltaKJk4JtOt4SG5I5zmA7v0/Mzjh1+/S906Rayd3Y=
 github.com/uptrace/bun/dialect/pgdialect v1.3.0 h1:0ZkGqGugxaPCxko4DV2f4d7i+FnM2Qj3rNpChfhiv54=
